@@ -1,0 +1,218 @@
+.transactions-list {
+  min-height: 100vh;
+  background-color: #f5f5f7;
+  padding: 20px 16px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+.container {
+  max-width: 100%;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* Card Balance Block */
+.card-balance-block {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  grid-row: 1 / 2;
+}
+
+.card-balance-block .label {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.card-balance-block .balance-amount {
+  font-size: 32px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 4px;
+}
+
+.card-balance-block .available {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Payment Due Block */
+.payment-due-block {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  position: relative;
+  min-height: 100px;
+  grid-column: 2;
+  grid-row: 1 / 3;
+}
+
+.payment-due-block .label {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.payment-due-block .payment-message {
+  font-size: 14px;
+  color: #000;
+}
+
+.payment-due-block .checkmark {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  font-size: 48px;
+  color: #000;
+  font-weight: 300;
+}
+
+/* Daily Points Block */
+.daily-points-block {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  grid-row: 2 / 3;
+}
+
+.daily-points-block .label {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.daily-points-block .points-amount {
+  font-size: 32px;
+  font-weight: 600;
+  color: #000;
+}
+
+/* Latest Transactions */
+.latest-transactions {
+  margin-top: 20px;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 16px;
+}
+
+.transactions {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.transaction-item {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.2s;
+}
+
+.transaction-item:active {
+  background-color: #f5f5f5;
+}
+
+.transaction-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+.transaction-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.transaction-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.transaction-name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+}
+
+.cashback {
+  font-size: 14px;
+  color: #666;
+}
+
+.transaction-details {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.pending {
+  font-weight: 500;
+  color: #666;
+}
+
+.description {
+  color: #666;
+}
+
+.transaction-footer {
+  font-size: 14px;
+  color: #666;
+}
+
+.authorized-user {
+  color: #666;
+}
+
+.date {
+  color: #666;
+}
+
+.transaction-amount {
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+.amount-positive {
+  font-size: 16px;
+  font-weight: 500;
+  color: #34c759;
+}
+
+.amount-negative {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000;
+}
+
+.transaction-arrow {
+  font-size: 20px;
+  color: #ccc;
+  flex-shrink: 0;
+}
